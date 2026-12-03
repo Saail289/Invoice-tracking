@@ -1,6 +1,6 @@
 # Freelancer Invoice Tracker — prototype
 
-An internal web app for an Indian company that works with freelancers. Each freelancer logs in and raises invoices to the **Admin**, the head of the company they work for. The Admin approves and pays them, and tracks GST, TDS and the TDS threshold. It's a single-page React + Tailwind app that keeps its data in the browser (`localStorage`), so it runs with no backend.
+An internal web app works with freelancers. Each freelancer logs in and raises invoices to the **Admin**, the head of the company they work for. The Admin approves and pays them, and tracks GST, TDS and the TDS threshold. It's a single-page React + Tailwind app that keeps its data in the browser (`localStorage`), so it runs with no backend.
 
 > Tax calculations are indicative. Verify them with your CA.
 
